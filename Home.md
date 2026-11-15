@@ -1,1 +1,24 @@
-Welcome to the dmrbridge-client-pc wiki!
+# DMRBridge 클라이언트 설명서 (PC)
+
+DMRBridge 클라이언트는 아마추어 무선 DMR 중계 서버 **DMRBridge**에 붙어서 DMR 무전(BrandMeister 등)을 듣고 말하는 프로그램입니다.
+휴대폰과 PC에서 화면과 쓰는 법이 같습니다. — 버전 0.4 · **제작자: 6K2KZR 최승훈** · MIT 라이선스
+
+**준비물**
+- DMRBridge가 켜진 PC (운영자가 설치·관리)
+- 서버 **주소**와 내 **포트 번호** — DMRBridge 운영자에게 받으세요 (예: 주소 192.168.0.10, 포트 32001)
+- 내 **콜사인**과 **DMR ID** (송신하려면 아마추어 무선국 허가 필요)
+
+음성 변환(보코더)은 서버가 합니다. 그래서 이 프로그램에는 보코더가 들어 있지 않고, 따로 구할 것도 없습니다.
+
+## 차례
+1. [[설치|설치]]
+2. [[처음 설정과 연결|처음-설정과-연결]]
+3. [[말하기|말하기]]
+4. [[슬롯|슬롯]]
+5. [[채널|채널]]
+6. [[설정|설정]]
+7. [[PC 전용 기능|PC-전용-기능]]
+8. [[문제 해결|문제-해결]]
+9. [[업데이트와 저작권|업데이트와-저작권]]
+
+휴대폰(안드로이드)판: [dmrbridge-client-android 설명서](https://github.com/seunghunchoi-dev/dmrbridge-client-android/wiki) · PDF 설명서는 Releases에 있습니다.
