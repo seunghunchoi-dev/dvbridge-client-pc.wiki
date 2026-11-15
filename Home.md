@@ -1,7 +1,7 @@
 # DVBridge 클라이언트 설명서 (PC)
 
 DVBridge 클라이언트는 아마추어 무선 DMR 중계 서버 **DVBridge**에 붙어서 DMR 무전(BrandMeister 등)을 듣고 말하는 프로그램입니다.
-휴대폰과 PC에서 화면과 쓰는 법이 같습니다. — 버전 0.5
+휴대폰과 PC에서 화면과 쓰는 법이 같습니다. — 버전 0.5.1
 
 > 0.4까지는 **DMRBridge 클라이언트**라는 이름이었습니다. 0.5부터 **DVBridge 클라이언트**입니다(서버도 DVBridge).
 
